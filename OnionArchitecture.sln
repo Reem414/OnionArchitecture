@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionArchitecture", "OnionArchitecture\OnionArchitecture.csproj", "{EF6DED51-9C67-4CCC-B7D7-C22F939A26B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{8F35EBA6-B7DF-41B9-A688-B411AF8F40CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL", "BL\BL.csproj", "{75E82BB0-BDDE-48BC-8CDF-D0ED8EDDADCB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF6DED51-9C67-4CCC-B7D7-C22F939A26B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF6DED51-9C67-4CCC-B7D7-C22F939A26B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF6DED51-9C67-4CCC-B7D7-C22F939A26B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF6DED51-9C67-4CCC-B7D7-C22F939A26B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F35EBA6-B7DF-41B9-A688-B411AF8F40CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F35EBA6-B7DF-41B9-A688-B411AF8F40CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F35EBA6-B7DF-41B9-A688-B411AF8F40CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F35EBA6-B7DF-41B9-A688-B411AF8F40CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75E82BB0-BDDE-48BC-8CDF-D0ED8EDDADCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75E82BB0-BDDE-48BC-8CDF-D0ED8EDDADCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75E82BB0-BDDE-48BC-8CDF-D0ED8EDDADCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75E82BB0-BDDE-48BC-8CDF-D0ED8EDDADCB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A962220D-6CCB-4DB0-85E0-5439DEFC08B4}
+	EndGlobalSection
+EndGlobal
